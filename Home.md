@@ -2,6 +2,8 @@
 
 * diseño visual
 * librería / framework
+    * http://www.sfml-dev.org/
+    * https://godotengine.org/
 * referencias
 
 https://es.wikipedia.org/wiki/Pong
