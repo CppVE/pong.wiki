@@ -4,6 +4,7 @@
 * librería / framework
     * http://www.sfml-dev.org/
     * https://godotengine.org/
+    * http://liballeg.org/
 * referencias
 
 https://es.wikipedia.org/wiki/Pong
@@ -15,11 +16,13 @@ http://www.html5gamedevs.com/topic/13472-four-player-pong-example-with-socketio/
 * posibilidad de un pong para Telegram? (HTML5, Godot supuestamente exporta a HTML5)
 * Pong3d 
 http://www.html5gamedevs.com/topic/25536-3d-pong/
+* Esto podría ser luego de la versión 1.0, pero el juego debería poderse jugar en línea (Usar sockets)
 
 ## Sugerencias
 * ver tutorial que se compartió en el grupo de juego Arkanoid, ahí ya se explica la pelota y la colisión con la "paleta", sirve de base para Pong también.
 https://www.youtube.com/watch?v=_4K3tsKa1Uc
 * escoger una licencia 
 http://choosealicense.com/
+
 
 ## Metodología de Trabajo
