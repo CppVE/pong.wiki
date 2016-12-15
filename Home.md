@@ -5,6 +5,7 @@
     * http://www.sfml-dev.org/
     * https://godotengine.org/
     * http://liballeg.org/
+    * Escribir un *thin wrapper* para OpenGL y OpenAL (si alguien está interesado en esa parte)
 * referencias
 
 https://es.wikipedia.org/wiki/Pong
@@ -18,6 +19,12 @@ http://www.html5gamedevs.com/topic/13472-four-player-pong-example-with-socketio/
 * Pong3d 
 http://www.html5gamedevs.com/topic/25536-3d-pong/
 * Esto podría ser luego de la versión 1.0, pero el juego debería poderse jugar en línea (Usar sockets)
+    * Si el juego va a ser en línea, me parece necesario que el gameplay sea determinístico, más información aquí http://gafferongames.com/networked-physics/deterministic-lockstep/
+    * Establecer una manera de asegurarse que todos los clientes sean iguales, para evitar cheats, ej. incluir un checksum del binario en el proceso de build para esto.
+* Establecer un *pipeline* que facilite a un artista poder visualizar cambios inmediatamente en el juego. Ej., un cambio en un shader, un cambio de un sprite.
+* Establecer una manera que permita alterar parámetros del juego y que se puedan ver los resultados inmediatamente, ej. propiedades de elasticidad de la pelota, velocidad de movimiento.
+* Veo que SFML no incluye tweens, sería bueno incorporarlos para algunos efectos visuales, ver esta charla https://www.youtube.com/watch?v=Fy0aCDmgnxg
+* Uso de características modernas de C++, C++11 y C++14 por lo menos.
 
 ## Sugerencias
 * ver tutorial que se compartió en el grupo de juego Arkanoid, ahí ya se explica la pelota y la colisión con la "paleta", sirve de base para Pong también.
