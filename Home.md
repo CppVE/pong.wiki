@@ -3,6 +3,7 @@
 * diseño visual
 * librería / framework
     * http://www.sfml-dev.org/
+    * https://www.libsdl.org/
     * https://godotengine.org/
     * http://liballeg.org/
     * Escribir un *thin wrapper* para OpenGL y OpenAL (si alguien está interesado en esa parte)
